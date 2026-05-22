@@ -1,0 +1,15 @@
+@@ -31,10 +31,10 @@
+ @JAMSComponentDescription(
+         title = "IsotopeMixer",
+         author = "Andrew Watson, Christian Birkel and Sven Kralisch",
+-        description = "The isotope mixing component used to mix the incoming isotope "
+-        + "composition with an existing value as a mass flux [edited 2026-05-15]",
+-        date = "2026-05-15",
+-        version = "1.0_1"
++        description = "The isotope mixing component used to mix the incoming isotope"
++        + "composition with an existing value as a mass flux",
++        date = "2023-04-04",
++        version = "1.0_0"
+ )
+ @VersionComments(entries = {
+     @VersionComments.Entry(version = "1.0_0", comment = "Initial version")
